@@ -1,0 +1,19 @@
+# Створення проєкту
+npm init -y
+npx hardhat --init
+npm install --save-dev hardhat
+
+# Встановлення залежностей готового проєкту
+npm install
+
+# Компіляція контрактів
+npx hardhat compile
+
+# Запуск тестів
+npx hardhat test
+
+# Запуск блокчейну (залишити термінал відкритим)
+npx hardhat node
+
+# Деплой контракту (в іншому терміналі)
+npx hardhat ignition deploy ignition/modules/Counter.ts --network localhost
